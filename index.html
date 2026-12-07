@@ -38,19 +38,19 @@ h1{font-size:clamp(28px,4.4vw,50px);margin-block:14px 12px}
 .btn--p{background:var(--pink);color:#fff}
 .btn--o{background:#fff;border-color:var(--blue);color:var(--blue)}
 /* flip grid */
-.flips{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+.flips{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px;grid-auto-rows:minmax(236px,auto)}
 .flip{position:relative;min-height:236px;perspective:1000px;background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;text-align:start}
-.flip__in{position:relative;width:100%;height:100%;min-height:236px;transition:transform 300ms cubic-bezier(.34,1.56,.64,1);transform-style:preserve-3d}
+.flip__in{display:block;position:relative;width:100%;height:100%;min-height:236px;transition:transform 300ms cubic-bezier(.34,1.56,.64,1);transform-style:preserve-3d}
 .flip[aria-expanded="true"] .flip__in{transform:rotateY(180deg)}
 .face{position:absolute;inset:0;border-radius:24px;padding:22px 20px;backface-visibility:hidden;border:1px solid #F0E4C7;background:#fff;box-shadow:0 16px 34px -30px rgba(34,48,60,.5)}
 .face--b{transform:rotateY(180deg);background:#F2FDF8;border-color:#BFEEDD;border-style:dashed}
-.face h3{font-size:19px}
-.face p{color:var(--mute);font-size:16px;margin-top:8px}
-.face .k{width:44px;height:44px;border-radius:15px;display:grid;place-items:center;font-family:'Baloo 2',sans-serif;font-weight:800;background:#FFF0D0;color:#6B4A00;margin-bottom:12px}
-.flip:nth-child(2) .face .k{background:#E7FBF4;color:#056B4E}
-.flip:nth-child(3) .face .k{background:#FFE9EF;color:#A01B3C}
-.flip:nth-child(4) .face .k{background:#EAF3FF;color:#1E4C9A}
-.flip:nth-child(5) .face .k{background:#F3ECFF;color:#4A2A8A}
+.face .h3{display:block;font-size:19px;font-weight:700;font-family:'Baloo Bhaijaan 2',sans-serif}
+.face .p{display:block;color:var(--mute);font-size:16px;margin-top:8px}
+.face .k{display:grid;width:44px;height:44px;border-radius:15px;display:grid;place-items:center;font-family:'Baloo 2',sans-serif;font-weight:800;background:#FFF0D0;color:#6B4A00;margin-bottom:12px}
+.flip:nth-child(2) .face .k{display:grid;background:#E7FBF4;color:#056B4E}
+.flip:nth-child(3) .face .k{display:grid;background:#FFE9EF;color:#A01B3C}
+.flip:nth-child(4) .face .k{display:grid;background:#EAF3FF;color:#1E4C9A}
+.flip:nth-child(5) .face .k{display:grid;background:#F3ECFF;color:#4A2A8A}
 .hint{color:var(--mute);font-size:14px;margin-top:10px}
 .flip:focus-visible .face{outline:3px solid var(--blue);outline-offset:3px}
 .band{margin:40px 0 0}
@@ -108,32 +108,32 @@ h2{font-size:clamp(24px,3.1vw,36px)}
     <div class="flips">
       <button class="flip" aria-expanded="false">
         <span class="flip__in">
-          <span class="face"><span class="k" aria-hidden="true">١</span><h3>فحص وتشخيص</h3><p>اضغط للتفاصيل</p></span>
-          <span class="face face--b"><h3>فحص وتشخيص</h3><p>فحوص طبية وتشخيص لمختلف أمراض الطفولة، كما ينشر المركز.</p></span>
+          <span class="face"><span class="k" aria-hidden="true">١</span><span class="h3">فحص وتشخيص</span><span class="p">اضغط للتفاصيل</span></span>
+          <span class="face face--b"><span class="h3">فحص وتشخيص</span><span class="p">فحوص طبية وتشخيص لمختلف أمراض الطفولة، كما ينشر المركز.</span></span>
         </span>
       </button>
       <button class="flip" aria-expanded="false">
         <span class="flip__in">
-          <span class="face"><span class="k" aria-hidden="true">٢</span><h3>متابعة النمو</h3><p>اضغط للتفاصيل</p></span>
-          <span class="face face--b"><h3>متابعة النمو</h3><p>متابعة نمو الطفل وتطوره على مراحل.</p></span>
+          <span class="face"><span class="k" aria-hidden="true">٢</span><span class="h3">متابعة النمو</span><span class="p">اضغط للتفاصيل</span></span>
+          <span class="face face--b"><span class="h3">متابعة النمو</span><span class="p">متابعة نمو الطفل وتطوره على مراحل.</span></span>
         </span>
       </button>
       <button class="flip" aria-expanded="false">
         <span class="flip__in">
-          <span class="face"><span class="k" aria-hidden="true">٣</span><h3>البرد والالتهابات</h3><p>اضغط للتفاصيل</p></span>
-          <span class="face face--b"><h3>البرد والالتهابات</h3><p>علاج نزلات البرد والالتهابات المختلفة.</p></span>
+          <span class="face"><span class="k" aria-hidden="true">٣</span><span class="h3">البرد والالتهابات</span><span class="p">اضغط للتفاصيل</span></span>
+          <span class="face face--b"><span class="h3">البرد والالتهابات</span><span class="p">علاج نزلات البرد والالتهابات المختلفة.</span></span>
         </span>
       </button>
       <button class="flip" aria-expanded="false">
         <span class="flip__in">
-          <span class="face"><span class="k" aria-hidden="true">٤</span><h3>نصائح للوالدين</h3><p>اضغط للتفاصيل</p></span>
-          <span class="face face--b"><h3>نصائح للوالدين</h3><p>إرشاد طبي للوالدين في التغذية والرعاية.</p></span>
+          <span class="face"><span class="k" aria-hidden="true">٤</span><span class="h3">نصائح للوالدين</span><span class="p">اضغط للتفاصيل</span></span>
+          <span class="face face--b"><span class="h3">نصائح للوالدين</span><span class="p">إرشاد طبي للوالدين في التغذية والرعاية.</span></span>
         </span>
       </button>
       <button class="flip" aria-expanded="false">
         <span class="flip__in">
-          <span class="face"><span class="k" aria-hidden="true">٥</span><h3>فحوص دورية</h3><p>اضغط للتفاصيل</p></span>
-          <span class="face face--b"><h3>فحوص دورية</h3><p>فحوص منتظمة للتأكد من صحة الطفل.</p></span>
+          <span class="face"><span class="k" aria-hidden="true">٥</span><span class="h3">فحوص دورية</span><span class="p">اضغط للتفاصيل</span></span>
+          <span class="face face--b"><span class="h3">فحوص دورية</span><span class="p">فحوص منتظمة للتأكد من صحة الطفل.</span></span>
         </span>
       </button>
     </div>
